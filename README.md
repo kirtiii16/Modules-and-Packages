@@ -30,3 +30,52 @@ Third-party Modules        |       External libraries installed via pip (e.g., n
 
 -> Examples: numpy, pandas, requests
 
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+
+* datetime module
+
+--> The datetime module in Python allows us to work with dates and times.
+--> It provides functions to get the current date & time, format dates, calculate differences, and manipulate time values
+
+ Importing the datetime Module
+
+✔ Common Format Codes:
+
+Code
+
+Meaning
+
+Example
+
+%Y         Year (4-digit)       2025
+
+%m         Month (2-digit)      02
+
+%d         Day (2-digit)        24
+
+%H         Hour (24-hour)       14
+
+%M         Minute               30
+
+%S         Second               45
+
+%A         Weekday              Monday
+
+%B         Month Name           February
+
+
+* Summary
+
+--> datetime.datetime.now() → Get the current date & time.
+
+--> datetime.datetime(year, month, day, hour, min, sec) → Create a custom date-time.
+
+--> .strftime(format) → Convert datetime to string (formatting).
+
+--> .strptime(string, format) → Convert string to datetime.
+
+--> timedelta(days=5, hours=2) → Perform date arithmetic.
+
+
+
