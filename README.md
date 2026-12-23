@@ -78,4 +78,50 @@ Example
 --> timedelta(days=5, hours=2) → Perform date arithmetic.
 
 
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+
+* Time_Module
+
+--> The time module in Python provides functions for handling time-related tasks, such as getting the current time, sleeping (delaying execution), measuring time intervals, and formatting timestamps.
+
+--> Common Format Codes:
+ 
+
+Code             Meaning              Example
+
+%Y               Year (4-digit)       2025
+
+%m               Month (2-digit)      02
+
+%d               Day (2-digit)        24
+
+%H               Hour (24-hour)       14
+
+%M               Minute               30
+
+%S               Second               45
+
+%A               Weekday              Monday
+
+%B               Month Name           February
+
+
+* Summary
+
+-->  time.time() → Get current time in seconds (epoch).
+
+-->  time.ctime() → Convert epoch to human-readable format.
+
+-->  time.localtime() → Convert epoch to structured time.
+
+-->  time.strftime(format, time_obj) → Format time into a string.
+
+-->  time.strptime(string, format) → Convert string to time object.
+
+-->  time.sleep(seconds) → Pause execution for a given time.
+
+-->  time.perf_counter() → Measure execution time.
+
+
 
