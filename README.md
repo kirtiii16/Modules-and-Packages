@@ -123,5 +123,26 @@ Code             Meaning              Example
 
 -->  time.perf_counter() → Measure execution time.
 
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+* math module
+
+--> The math module provides various mathematical functions for arithmetic operations, logarithms, trigonometry, factorials, and more.
+
+* Summary
+--> math.sqrt(x) → Square root
+
+--> math.pow(x, y) → Power (x^y)
+
+--> math.factorial(x) → Factorial
+
+--> math.log(x, base) → Logarithm
+
+--> math.sin(), math.cos(), math.tan() → Trigonometry
+
+--> math.pi, math.e → Mathematical constants
+
+--> math.floor(), math.ceil(), math.trunc() → Rounding functions
+
 
 
